@@ -1,4 +1,4 @@
-## Smooth Zoom Documentation - Version .92
+## Smooth Zoom Documentation - Version 1.00
 ***
 The Smooth Zoom Actor Component plugin allows for easy creation of smooth camera zoom on any Actor / Pawn / Character that has a spring arm and camera component. This plugin is in BETA form and could crash, but I've (and others) have tested and it appears to be working fine.  Once additional testing has been completed, I'll change the version to 1.00 and compile as SHIPPING.
 
