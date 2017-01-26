@@ -1,3 +1,9 @@
+## Version 1.2 (from Cloud2004)
+
+- Improved FInterpTo to only fire when needed
+- Cleaned up unnecessary C++ code
+- Cleaned up Check Min / Max of SpringArm
+
 ## Version 1.1
 
 - Removed requirement for a ZoomUnits float variable as its been moved to the component itself.
