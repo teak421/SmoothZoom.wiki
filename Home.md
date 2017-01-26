@@ -1,4 +1,4 @@
-## Smooth Zoom Documentation - Version 1.1
+## Smooth Zoom Documentation - Version 1.2
 ***
 The Smooth Zoom Actor Component plugin allows for easy creation of smooth camera zoom on any Actor / Pawn / Character that has a spring arm and camera component. The current version is 1.1.  See ChangeLog [here.](https://github.com/teak421/SmoothZoom/wiki/ChangeLog)
 
@@ -24,6 +24,8 @@ A picture is worth a thousand words, so see below.
 ![Example BP](https://s19.postimg.org/n2p5ptt6b/Smooth_Zoom1_1.png)
 
 Special thanks to Orfeas Eleftherior for guidance and also to Valkrysa for testing.  And, to VictorBurgos who said my first version sucked (and it did) which forced me to keep going!
+
+Thanks to Cloud2004 for some C++ cleanup / improvement. 
 
 Unreal Engine forum link [here.](https://forums.unrealengine.com/showthread.php?129845-Smooth-Zoom-Actor-Component-Plugin)
 
