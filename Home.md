@@ -29,4 +29,6 @@ Thanks to Cloud2004 for some C++ cleanup / improvement.
 
 Unreal Engine forum link [here.](https://forums.unrealengine.com/showthread.php?129845-Smooth-Zoom-Actor-Component-Plugin)
 
+Discord support channel: https://discord.gg/q2T6jyJ 
+
 
