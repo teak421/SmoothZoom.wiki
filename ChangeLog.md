@@ -1,4 +1,4 @@
-## Version 1.3 (tested to 4.16 p2)
+## Version 1.3
 - Changed AC_SmoothZoom category from Custom to Camera (inside the Actor Component drop down)
 - Added default values on the actor component AC_SmoothZoom to prevent crashes if not set and play started.
 - Added check on the Blueprint node 'SET SPRINGARM COMPONENT' to prevent compile when no SpringArm component is attached to the pin ASSIGNED SPRING ARM.  Prevents crashing when play started and no assignment has been set.
