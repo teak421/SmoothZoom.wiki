@@ -1,6 +1,6 @@
-## Smooth Zoom Documentation - Version 1.2
+## Smooth Zoom Documentation - Version 1.3
 ***
-The Smooth Zoom Actor Component plugin allows for easy creation of smooth camera zoom on any Actor / Pawn / Character that has a spring arm and camera component. The current version is 1.2.  See ChangeLog [here.](https://github.com/teak421/SmoothZoom/wiki/ChangeLog)
+The Smooth Zoom Actor Component plugin allows for easy creation of smooth camera zoom on any Actor / Pawn / Character that has a spring arm and camera component. The current version is 1.3.  See ChangeLog [here.](https://github.com/teak421/SmoothZoom/wiki/ChangeLog)
 
 To use this plugin, you will need to copy the contents into the PLUGINS folder inside of your project directory.  Start the editor and enable under the PLUGINS menu option under EDIT.
 
