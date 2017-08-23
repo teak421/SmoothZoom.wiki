@@ -25,11 +25,7 @@ A picture is worth a thousand words, so see below.
 
 Special thanks to Orfeas Eleftherior for guidance and also to Valkrysa for testing.  And, to VictorBurgos who said my first version sucked (and it did) which forced me to keep going!
 
-Thanks to Cloud2004 for some C++ cleanup / improvement. 
-
 Unreal Engine forum link [here.](https://forums.unrealengine.com/showthread.php?129845-Smooth-Zoom-Actor-Component-Plugin)
-
-Discord support channel: https://discord.gg/q2T6jyJ 
 
 Video here: https://www.youtube.com/watch?v=B7BFLj9KI8E
 
