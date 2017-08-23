@@ -1,3 +1,9 @@
+## Version 1.32
+- Improved tick checking to reduce calls... Thanks to Andre Lohan (dc5ala) for the good catch!
+
+## Version 1.31
+- 4.16+ only. No longer uses deprecated function in the build file. Use previous release for versions before 4.16.
+
 ## Version 1.3
 - Changed AC_SmoothZoom category from Custom to Camera (inside the Actor Component drop down)
 - Added default values on the actor component AC_SmoothZoom to prevent crashes if not set and play started.
