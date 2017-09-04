@@ -1,5 +1,6 @@
 ## Version 1.40
 - Added the ability to set the defaults in the PROJECT SETTINGS under GAME.
+- Compiled WIN64 version.  Simply go to RELEASES and download the Version 1.40 and put into your engine plugins directory.
 
 ## Version 1.32
 - Improved tick checking to reduce calls... Thanks to Andre Lohan (dc5ala) for the good catch!
