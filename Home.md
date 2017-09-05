@@ -1,8 +1,10 @@
-## Smooth Zoom Documentation - Version 1.3
+## Smooth Zoom Documentation - Version 1.4
 ***
 The Smooth Zoom Actor Component plugin allows for easy creation of smooth camera zoom on any Actor / Pawn / Character that has a spring arm and camera component. The current version is 1.4.  See ChangeLog [here.](https://github.com/teak421/SmoothZoom/wiki/ChangeLog)
 
-To use this plugin, you will need to copy the contents into the PLUGINS folder inside of your project directory.  Start the editor and enable under the PLUGINS menu option under EDIT.
+To use this plugin, you will need to copy the contents into the PLUGINS folder inside of your project directory.  Start the editor and enable under the PLUGINS menu option under EDIT.  
+
+You can also download the release package and copy to your engine plugin directory.  Doing so will allow use of Blueprint only projects.  Binaries are for Win64 ONLY.
 
 Before adding the SmoothZoom component to your Blueprint, be sure to go to your project settings and add the necessary InputActions (i.e. ZoomIn, ZoomOut).
 
