@@ -1,3 +1,6 @@
+## Version 1.50
+- Added a nullprt check when the SpringArm has not been setup correct. (thanks to Beerbill).
+- Added support for UE 4.22
 ## Version 1.40
 - Added the ability to set the defaults in the PROJECT SETTINGS under GAME.
 - Compiled WIN64 version.  Simply go to RELEASES and download the Version 1.40 and put into your engine plugins directory.
